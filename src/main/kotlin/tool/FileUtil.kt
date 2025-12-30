@@ -46,7 +46,7 @@ object FileUtil {
     }
 
     fun releaseAdb(){
-        val adbDir = File(getUserHomeFile(),".AndroidAdbTool${File.separator}runtimeAdbFiles")
+        val adbDir = File(getUserHomeFile(),".config${File.separator}AndroidAdbTool${File.separator}runtimeAdbFiles")
         if(adbDir.isFile){
             adbDir.delete()
         }
@@ -83,7 +83,7 @@ object FileUtil {
     }
 
     fun getCacheDir(): File {
-        val cacheDir = File(getUserHomeFile(),".AndroidAdbTool${File.separator}runtimeCache")
+        val cacheDir = File(getUserHomeFile(),".config${File.separator}AndroidAdbTool${File.separator}runtimeCache")
         if(cacheDir.isFile){
             cacheDir.delete()
         }
@@ -121,7 +121,7 @@ object FileUtil {
     }
 
     fun getConfigFile(fileName:String): File {
-        val dir = File(getUserHomeFile(),".AndroidAdbTool${File.separator}config")
+        val dir = File(getUserHomeFile(),".config${File.separator}AndroidAdbTool${File.separator}config")
         if(dir.isFile){
             dir.delete()
         }

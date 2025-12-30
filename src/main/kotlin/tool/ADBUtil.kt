@@ -579,7 +579,7 @@ object ADBUtil {
      * 获取ADB路径
      */
     private fun getAdbPath(): String {
-        val adbDir = File(FileUtil.getUserHomeFile(), ".AndroidAdbTool${File.separator}runtimeAdbFiles")
+        val adbDir = File(FileUtil.getUserHomeFile(), ".config${File.separator}AndroidAdbTool${File.separator}runtimeAdbFiles")
         val adbFile = if (PlatformUtil.isWindows()) {
             File(adbDir, "adb.exe")
         } else {
