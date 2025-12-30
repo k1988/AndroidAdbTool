@@ -4,3 +4,7 @@
 /build
 .idea/jarRepositories.xml
 /apkinstaller.properties
+*.class
+/bin
+/local.properties
+.vscode
